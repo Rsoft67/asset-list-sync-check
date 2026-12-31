@@ -32,7 +32,7 @@ The result is in [example/result.txt](example/result.txt).
 
 ## Limits
 
-- All lists are invented. I have never worked with a real CMMS or with the data of a cryogenic plant.
+- All lists are invented. No real maintenance data was used.
 - Two identical devices at the same place, both without serial number, are left as missing.
 - It reads files. It does not write to any database.
 
