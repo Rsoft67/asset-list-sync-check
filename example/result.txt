@@ -1,0 +1,22 @@
+
+renamed: 1
+   PV2310 | PV1310
+
+replaced: 1
+   CP0100 | CP0090
+
+to confirm: 1
+   PT0880 | PT0808
+
+missing in cmms: 1
+   TT0999
+
+missing in engineering: 1
+   PV0007
+
+different: 1
+   PV2311 | location | B12 | B13
+
+orders on unknown: 2
+   W501
+   W503

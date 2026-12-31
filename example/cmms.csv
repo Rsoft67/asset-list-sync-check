@@ -1,0 +1,8 @@
+code,type,serial,location
+PV1310,valve,S4410021,B12
+PV2311,valve,S4410022,B13
+TT0145,temperature sensor,S7001934,B03
+CP0090,compressor,S1100450,B40
+PT0808,pressure sensor,,B07
+HX0301,heat exchanger,S5500120,B21
+PV0007,valve,S4400001,B02
